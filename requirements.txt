@@ -1,0 +1,1 @@
+fastapi>=0.115,<1uvicorn[standard]>=0.34,<1httpx>=0.27,<1pytest>=8,<9
